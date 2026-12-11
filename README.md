@@ -24,6 +24,6 @@ The app has no build step, package installation, backend, or API key. Internet a
 - A rotatable and zoomable Three.js model of the agent loop, with keyboard controls and a live tool-budget/cost calculation.
 - Twenty-seven scenario-based interview questions and answer guidance for fresher through senior experience bands.
 - Search across lessons, interview questions, and glossary; difficulty filters; bookmarks; and resume-where-you-left-off behavior. No visible progress levels or completion meters.
-- Jayasurya SM's professional headshot, stored locally in `assets/jayasurya-headshot.jpg`.
+- Jayasurya SM's professional headshot and four portfolio certifications currently marked Earned: AI-900, AI-102, DP-700, and Claude Certified Developer. Badge images are stored locally; credentials pending verification are excluded.
 
 This is an original educational guide, not an exhaustive survey of every AI-agent research area or a replacement for specialist coursework. References are supplied for deeper study.
