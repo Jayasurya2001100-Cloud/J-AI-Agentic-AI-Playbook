@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="J-AI Agentic AI Playbook: an original, interactive guide to building capable, safe, and reliable AI agents." />
+  <meta name="author" content="Jayasurya SM" />
+  <meta name="theme-color" content="#f5f8fc" />
+  <title>J-AI Agentic AI Playbook — Designing reliable AI agents</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Agentic AI playbook navigation">
+    <a class="brand" href="#" data-view="home" aria-label="J-AI Agentic AI Playbook home">
+      <span class="brand-symbol" aria-hidden="true"><span>J</span><i></i></span>
+      <span class="brand-lockup"><strong>J-AI <b>Playbook</b></strong><small>AGENTIC AI · FROM GOALS TO ACTION</small></span>
+    </a>
+    <button class="sidebar-close" id="sidebar-close" type="button" aria-label="Close navigation">×</button>
+
+    <div class="sidebar-label">YOUR LEARNING SPACE</div>
+    <button class="nav-link active" type="button" data-view="home"><span class="nav-icon">⌂</span>Overview</button>
+    <button class="nav-link" type="button" data-view="curriculum"><span class="nav-icon">▤</span>Learning path<span class="nav-count" id="lesson-count">8</span></button>
+    <button class="nav-link" type="button" data-view="interviews"><span class="nav-icon">⌕</span>Interview practice<span class="nav-count" id="interview-count">27</span></button>
+    <button class="nav-link" type="button" data-view="glossary"><span class="nav-icon">Aa</span>Agentic AI glossary</button>
+    <button class="nav-link" type="button" data-view="references"><span class="nav-icon">↗</span>Further study</button>
+
+    <div class="sidebar-label lesson-label">THE PLAYBOOK</div>
+    <nav class="lesson-nav" id="lesson-navigation" aria-label="Lessons"></nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-label">BOOKMARKS</div>
+      <div id="bookmark-list" class="bookmark-list"></div>
+      <div class="sidebar-author">
+        <img src="assets/jayasurya-headshot.jpg" alt="" width="42" height="42" />
+        <div><strong>Jayasurya SM</strong><small>Author · AI Engineer</small></div>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <button class="icon-button mobile-menu" id="menu-button" type="button" aria-label="Open navigation">☰</button>
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><span>J-AI Agentic AI Playbook</span><span aria-hidden="true">/</span><strong id="breadcrumb-current">Overview</strong></nav>
+      <label class="search-box" aria-label="Search lessons, glossary, and interviews">
+        <span aria-hidden="true">⌕</span>
+        <input id="global-search" type="search" placeholder="Search Agentic AI…" autocomplete="off" />
+        <kbd>Ctrl K</kbd>
+      </label>
+    </header>
+
+    <section class="app-view active" id="home-view" aria-label="Playbook overview">
+      <div class="welcome-row">
+        <div>
+          <span class="eyebrow"><i></i> A PRACTICAL, READING-FIRST COURSE</span>
+          <h1>Agentic AI, from <em>goals to guardrails.</em></h1>
+          <p>Understand how AI agents plan, use tools, retrieve evidence, and take bounded actions—then learn how to evaluate and deploy them responsibly.</p>
+        </div>
+      </div>
+
+      <section class="hero-card">
+        <div class="hero-copy">
+          <span class="hero-kicker">J-AI AGENTIC AI PLAYBOOK</span>
+          <h2>Build agents that<br />know when to <em>stop.</em></h2>
+          <p>Start with everyday intuition, work through practical mathematics, inspect readable Python, and progress toward production architecture.</p>
+          <button class="button button-light" id="start-learning" type="button">Start with lesson 1 <span aria-hidden="true">→</span></button>
+          <div class="hero-meta"><span>12 sequenced lessons</span><span>Beginner → advanced</span><span>About 4 hours</span></div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-loop"><span>GOAL</span><b>→</b><span>OBSERVE</span><b>→</b><span>DECIDE</span><b>→</b><span>ACT</span><b>→</b><span>VERIFY</span></div>
+          <div class="hero-loop-caption"><i></i> A bounded agent loop, at a glance</div>
+        </div>
+      </section>
+
+      <div class="section-heading">
+        <div><span class="section-kicker">THE ROADMAP</span><h2>Twelve lessons, one connected system</h2></div>
+        <button class="text-button" type="button" data-view="curriculum">Explore the learning path →</button>
+      </div>
+      <div class="roadmap-grid" id="home-roadmap"></div>
+
+      <section class="author-card">
+        <img class="author-photo" src="assets/jayasurya-headshot.jpg" alt="Portrait of Jayasurya SM" width="104" height="104" />
+        <div>
+          <span class="section-kicker">AUTHOR AND COURSE GUIDE</span>
+          <h2>Jayasurya SM</h2>
+          <p class="author-role">AI Engineer · Generative AI · Agentic Systems</p>
+          <p class="author-bio">This original Agentic AI playbook is written and built by Jayasurya SM. It turns practical agent design into a progressive course with worked scenarios, code, evaluation, and safeguards.</p>
+          <a href="https://jayasuryasm-portfolio.netlify.app/" target="_blank" rel="noopener noreferrer">Read the author profile ↗</a>
+        </div>
+      </section>
+
+      <div class="scope-note"><strong>Scope:</strong> This is a focused guide to LLM-based agent systems, not a claim to cover every agent, robotics, planning, or multi-agent research topic. Each lesson includes references for deeper study.</div>
+      <footer class="page-footer">J-AI Agentic AI Playbook <span>·</span> Written and built by Jayasurya SM <span>·</span> Original explanations and examples</footer>
+    </section>
+
+    <section class="app-view" id="curriculum-view" aria-label="Agentic AI learning path">
+      <div class="page-intro"><span class="section-kicker">THE PLAYBOOK</span><h1>Your Agentic AI learning path</h1><p>Follow the prerequisites from foundations to production, or jump to a lesson you need. Difficulty and estimated reading time are shown for every lesson.</p></div>
+      <div class="filter-row">
+        <span id="curriculum-count" aria-live="polite"></span>
+        <div class="level-filters" role="group" aria-label="Filter lessons by difficulty">
+          <button class="filter-button active" type="button" data-level="all" aria-pressed="true">All levels</button>
+          <button class="filter-button" type="button" data-level="beginner" aria-pressed="false">Beginner</button>
+          <button class="filter-button" type="button" data-level="intermediate" aria-pressed="false">Intermediate</button>
+          <button class="filter-button" type="button" data-level="advanced" aria-pressed="false">Advanced</button>
+        </div>
+      </div>
+      <div class="course-list" id="course-list"></div>
+    </section>
+
+    <section class="app-view" id="lesson-view" aria-label="Lesson">
+      <div class="lesson-topline"><button class="back-button" type="button" data-view="curriculum">← All lessons</button><span id="lesson-position"></span></div>
+      <div class="lesson-layout">
+        <article class="lesson-article" id="lesson-content"></article>
+        <aside class="lesson-aside" aria-label="In this lesson">
+          <div class="aside-card"><nav id="lesson-toc"></nav></div>
+          <div class="aside-note"><strong>Study tip</strong><p>Try the intuition first, then open the math and advanced details as you need them.</p></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="app-view" id="interviews-view" aria-label="Agentic AI interview practice">
+      <div class="page-intro"><span class="section-kicker">PRACTISE EXPLAINING, NOT MEMORIZING</span><h1>Agentic AI interview practice</h1><p>Scenario-based questions across fresher, early-career, experienced, and senior roles. Each includes an example answer, a response tip, and a likely follow-up.</p></div>
+      <div class="interview-filter">
+        <label>Experience band<select id="experience-filter"><option value="all">All experience levels</option></select></label>
+        <label>Search questions<input id="interview-search" type="search" placeholder="Try tools, RAG, evaluation…" /></label>
+      </div>
+      <div class="interview-results" id="interview-results" aria-live="polite"></div>
+      <div id="interview-list" class="interview-list"></div>
+    </section>
+
+    <section class="app-view" id="glossary-view" aria-label="Agentic AI glossary">
+      <div class="page-intro"><span class="section-kicker">THE LANGUAGE OF AGENTS</span><h1>Agentic AI glossary</h1><p>Plain-language definitions for the terms used throughout this playbook.</p></div>
+      <label class="glossary-search">Search glossary<input id="glossary-search" type="search" placeholder="Find a term…" /></label>
+      <div class="glossary-grid" id="glossary-grid"></div>
+    </section>
+
+    <section class="app-view" id="references-view" aria-label="Further study">
+      <div class="page-intro"><span class="section-kicker">GO BEYOND THIS PLAYBOOK</span><h1>Further study</h1><p>These primary papers, engineering books, and security references extend the original explanations in this course.</p></div>
+      <div class="reference-grid" id="reference-list"></div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+</div>
+<script src="content-data.js"></script>
+<script src="extended-content.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
